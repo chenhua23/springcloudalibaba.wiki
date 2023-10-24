@@ -1,13 +1,13 @@
-SpringCloud版本：2022.0.0
-SpringCloud Alibab版本：2022.0.0.0-RC2
-Spring Boot版本：3.0.2
+# SpringCloud版本：2022.0.0
+# SpringCloud Alibab版本：2022.0.0.0-RC2
+# Spring Boot版本：3.0.2
 备注：版本参照地址：https://github.com/alibaba/spring-cloud-alibaba/wiki/%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E，POM的总版本最好参照官方wiki文档，负责服务启动会报bean不能创建的错误
 实践报错记录：
-1.模块编译报错：Unable to make field private com.sun.tools.javac.processing.JavacProcessingE
+# 1.模块编译报错：Unable to make field private com.sun.tools.javac.processing.JavacProcessingE
 可能原因：
 1)JDK版本冲突，导入的JDK版本和项目本身使用的版本
 2)如果引入了lombok插件，也可能是lombok版本冲突引起
-2.对于当前版本，消费端使用@LoadBalanced注解，如果要使负载均衡功能可用，必须增加新的依赖：
+# 2.对于当前版本，消费端使用@LoadBalanced注解，如果要使负载均衡功能可用，必须增加新的依赖：
 <dependency>
   <groupId>org.springframework.cloud</groupId>
   <artifactId>spring-cloud-starter-loadbalancer</artifactId>

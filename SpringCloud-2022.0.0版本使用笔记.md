@@ -7,6 +7,10 @@ Spring Boot版本：3.0.2
 可能原因：
 1)JDK版本冲突，导入的JDK版本和项目本身使用的版本
 2)如果引入了lombok插件，也可能是lombok版本冲突引起
-2.
+2.对于当前版本，消费端使用@LoadBalanced注解，如果要使负载均衡功能可用，必须增加新的依赖：
+<dependency>
+  <groupId>org.springframework.cloud</groupId>
+  <artifactId>spring-cloud-starter-loadbalancer</artifactId>
+</dependency>
 
 

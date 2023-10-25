@@ -30,8 +30,7 @@ spring:
 配置
 
 ### 5.nacos 2.X版本使用grpc代替http做通信协议，基于低延迟和高吞吐量考虑，所以在搭建nacos集群的时候，不能只配置http反向代理，还需要增加如下配置：
-# nginx使用tcp代理 nacos2.X使用grpc代替http进行通信，所以默认的http连接配置不生效，grpc代替http有低延迟和高吞吐量的优点
-
+nginx使用tcp代理 nacos2.X使用grpc代替http进行通信，所以默认的http连接配置不生效，grpc代替http有低延迟和高吞吐量的优点
 stream {
 upstream cluster {
    server 10.190.240.127:4333 weight=1;

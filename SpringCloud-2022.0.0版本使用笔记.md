@@ -21,3 +21,12 @@
    <groupId>org.springframework.cloud</groupId>
    <artifactId>spring-cloud-starter-bootstrap</artifactId>
 </dependency>
+
+### 4.如果使用到bootstrap.yml文件，注册等相关配置应该写在：bootstrap.yml里面，表示优先加载，如果将注册等配置写在application.yml就会出现配置信息读取不到的问题
+application.yml可以保留环境切换
+spring:
+  profiles:
+    active: dev
+配置
+
+

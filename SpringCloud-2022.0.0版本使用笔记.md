@@ -15,4 +15,8 @@
   <artifactId>spring-cloud-starter-loadbalancer</artifactId>
 </dependency>
 否则会报错：java.net.UnknowHostException
-
+### 3.当前版本，如果要使用nacos作为注册中心，需要使用到bootstrap.yml文件，但是spring cloud默认已经将其禁用，需要增加依赖：
+<dependency>
+   <groupId>org.springframework.cloud</groupId>
+   <artifactId>spring-cloud-starter-bootstrap</artifactId>
+</dependency>

@@ -42,5 +42,5 @@ server {
    proxy_pass cluster;
 }
 }
-
+### 6.目前发现sentinel1.8.6配置系统保护规则不生效
 
